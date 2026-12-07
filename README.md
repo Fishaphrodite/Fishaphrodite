@@ -6,6 +6,7 @@
 
 Current interests feature : 
 
+- Old consoles and Videogames
 - Batocera.linux : https://github.com/batocera-linux/batocera.linux
 - EasyRPG-player : https://github.com/EasyRPG/Player
 - Random Japanese Touhou Fangames that I don't have anything to do with
